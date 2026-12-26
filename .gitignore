@@ -9,3 +9,4 @@ __pycache__/
 
 # Keys and secrets
 .env
+s02_secret.txt
