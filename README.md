@@ -10,6 +10,6 @@ Progress Tracker: Notion, Git Commits, Roadmap.md
 
 Current Tools: Claude Code, VS Code, Dict-ionary (a Claude-built), Python
 
-- 's00_todo.py': a simple program to add and delete indexes of "to-dos" (not saved to a file yet)
-- 's01_hello.py': a simple "Hello World!" program. Introductionary. With a little twist.
+- s00_todo.py: a simple program to add and delete indexes of "to-dos" (not saved to a file yet)
+- s01_hello.py: a simple "Hello World!" program. Introductionary. With a little twist.
 
