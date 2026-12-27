@@ -10,3 +10,6 @@ __pycache__/
 # Keys and secrets
 .env
 s02_secret.txt
+
+# Personal Cheatsheet
+cheatsheet.py
