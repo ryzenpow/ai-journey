@@ -10,6 +10,10 @@ __pycache__/
 # Keys and secrets
 .env
 s02_secret.txt
+.idea/
 
 # Personal Cheatsheet
 cheatsheet.py
+
+# Lessons
+30DaysOfPython
